@@ -1,0 +1,8 @@
+
+# Apple Silicon TensorFlow
+tensorflow-macos>=2.15
+tensorflow-metal>=1.1
+tensorflow-datasets>=4.9
+numpy>=1.26
+Pillow>=10.0
+matplotlib>=3.8
